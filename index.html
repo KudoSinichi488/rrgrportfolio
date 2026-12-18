@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Rex Rommel Gerarcas Portfolio</title>
 
-   <!-- Favicon -->
+  <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="apple-touch-icon" href="Messenger_creation_0881B76B-5EAA-4249-A587-E5A17FFF0C8E.jpeg">
-  
+  <link rel="apple-touch-icon" href="favicon.png">
+
   <!-- Style -->
   <link rel="stylesheet" href="style.css"/>
 
@@ -44,7 +44,7 @@
   <div class="hero-left">
     <h1 class="hero-text">Rex Rommel<br>Resnera Gerarcas</h1>
     <p class="subtitle">Website Portfolio</p>
-    <p class="tagline">BSIT • SNSU • NC II Holder</p>
+    <span class="hero-badge">BSIT • SNSU • NC II Holder</span>
   </div>
   <div class="hero-right">
     <img src="hero.gif" alt="Hero GIF">
@@ -86,7 +86,7 @@
     </p>
 
     <a class="project-link"
-       href="https://kudosinichi488.github.io/e-tutorlearningportal/"
+       href="https://kudosinichi488.github.io/Gerarcasrex/preloader/"
        target="_blank">
        Visit Live Project
     </a>
@@ -143,10 +143,19 @@
       </p>
     </div>
 
+    <!-- Astronomy -->
+    <div class="hobby-card" data-aos="fade-up" data-aos-delay="300">
+      <img class="hobby-img" src="astronomy.jpg" alt="Astronomy">
+      <h3>Astronomy</h3>
+      <p>
+        I am fascinated by galaxies, deep-space missions like Voyager 1, and cosmic scales—such as calculating light-travel distances like 1 light-day or the 8 minutes it takes sunlight to reach Earth. Looking at distant stars means seeing the past, which fuels my curiosity about how the universe works.
+      </p>
+    </div>
+
   </div>
 </section>
 
-<!-- SKILLS (PLAIN BACKGROUND LIKE OTHERS) -->
+<!-- SKILLS -->
 <section id="skills" class="section glass" data-aos="fade-up">
   <h2>Skills</h2>
 
@@ -270,6 +279,95 @@
       <div class="text">
         <strong>Instagram</strong>
         <span>RexRommelGerarcas</span>
+      </div>
+      <i class="fas fa-arrow-up-right-from-square arrow"></i>
+    </a>
+
+    <!-- TikTok -->
+    <a class="connect-item" href="https://www.tiktok.com/@rommelrex2" target="_blank">
+      <div class="icon">
+        <img src="tiktok.png" alt="TikTok">
+      </div>
+      <div class="text">
+        <strong>TikTok</strong>
+        <span>rrGs</span>
+      </div>
+      <i class="fas fa-arrow-up-right-from-square arrow"></i>
+    </a>
+
+    <!-- YouTube -->
+    <a class="connect-item" href="https://youtube.com/@rexrommelgerarcas932" target="_blank">
+      <div class="icon">
+        <img src="yt.png" alt="YouTube">
+      </div>
+      <div class="text">
+        <strong>YouTube</strong>
+        <span>@rexrommelgerarcas932</span>
+      </div>
+      <i class="fas fa-arrow-up-right-from-square arrow"></i>
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Rex Rommel R. Gerarcas
+</footer>
+
+<!-- SINGLE CERTIFICATE LIGHTBOX MODAL -->
+<div id="certModal" class="cert-modal" onclick="closeCertificate(event)">
+  <span class="cert-close" onclick="closeCertificate(event)">&times;</span>
+  <img id="certModalImg" class="cert-modal-img" src="" alt="Certificate Preview">
+</div>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="main.js"></script>
+<script>
+  AOS.init({
+    duration: 700,
+    once: false,
+    mirror: true,
+    easing: 'ease-in-out'
+  });
+
+  function openCertificate(img) {
+    const modal = document.getElementById("certModal");
+    const modalImg = document.getElementById("certModalImg");
+    if (!modal || !modalImg) return;
+
+    modalImg.src = img.src;
+    modalImg.alt = img.alt || "Certificate Preview";
+    modal.style.display = "flex";
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeCertificate(event) {
+    const modal = document.getElementById("certModal");
+    if (!modal) return;
+
+    if (
+      !event ||
+      event.target === modal ||
+      event.target.classList.contains("cert-close")
+    ) {
+      modal.style.display = "none";
+      document.body.style.overflow = "";
+    }
+  }
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") {
+      const modal = document.getElementById("certModal");
+      if (modal && modal.style.display === "flex") {
+        modal.style.display = "none";
+        document.body.style.overflow = "";
+      }
+    }
+  });
+</script>
+</body>
+</html>
+       <span>RexRommelGerarcas</span>
       </div>
       <i class="fas fa-arrow-up-right-from-square arrow"></i>
     </a>
